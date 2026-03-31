@@ -12,12 +12,6 @@ You must have **Jesse already installed** before using this repository. Follow t
 
 **[https://docs.jesse.trade/docs/getting-started/](https://docs.jesse.trade/docs/getting-started/)**
 
-In addition to Jesse, install scikit-learn:
-
-```bash
-pip install scikit-learn
-```
-
 ---
 
 ## What is the Triple-Barrier Method?
